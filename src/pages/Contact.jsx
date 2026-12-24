@@ -12,7 +12,7 @@ function Contact() {
 
         <p>Department: Information Technology</p>
         <p>College: PGP College of Engineering and Technology</p>
-        <p>Location: Mettuppalayam, Tamil Nadu</p>
+        <p>Location: Namakkal, Tamil Nadu</p>
         <p>Languages: Tamil and English</p>
         <p>
           Email:{" "}
