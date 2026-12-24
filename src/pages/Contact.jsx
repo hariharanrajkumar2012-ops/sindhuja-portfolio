@@ -12,7 +12,8 @@ function Contact() {
 
         <p>Department: Information Technology</p>
         <p>College: PGP College of Engineering and Technology</p>
-        <p>Location: Namakkal, Tamil Nadu</p>
+        <p>Location: Mettupalayam, Tamil Nadu</p>
+        <p>Languages: Tamil and English</p>
         <p>
           Email:{" "}
           <a href="mailto:hariharanrajkumar2012@gmail.com">

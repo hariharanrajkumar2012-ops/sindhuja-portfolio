@@ -10,7 +10,7 @@ function Home() {
 
         <h1>Hello, I'm <span>R. Sindhuja</span></h1>
 
-        <h2>B.Tech Information Technology Student</h2>
+        <h2>Full Stack Web Developer | B.Tech Information Technology</h2>
 
         <p>
           Aspiring Full Stack Developer and Python Developer.

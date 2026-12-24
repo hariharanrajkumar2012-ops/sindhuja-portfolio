@@ -17,6 +17,14 @@ function About() {
         </p>
 
         <p>
+          Location: Mettupalayam, Tamil Nadu
+        </p>
+
+        <p>
+          Languages: Tamil and English
+        </p>
+
+        <p>
           I have an interest in Full Stack Development,
           Python Programming, Web Technologies and
           Software Development.
