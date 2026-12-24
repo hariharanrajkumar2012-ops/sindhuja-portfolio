@@ -8,9 +8,9 @@ function Home() {
       <div className="home-content">
         <p className="welcome">WELCOME TO MY PORTFOLIO</p>
 
-        <h1>Hello, I'm <span>R. Sindhuja</span></h1>
+        <h1>Hello, I'm <span>SINDHUJA R</span></h1>
 
-        <h2>Full Stack Web Developer | B.Tech Information Technology</h2>
+        <h2>Full Stack Web Developer | B.Tech - Information Technology</h2>
 
         <p>
           Aspiring Full Stack Developer and Python Developer.

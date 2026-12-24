@@ -4,9 +4,9 @@ import React from "react";
 function Footer() {
   return (
     <footer className="footer">
-      <h2>Sindhuja.</h2>
+      <h2>SINDHUJA R</h2>
       <p>B.Tech Information Technology Student</p>
-      <p>© 2026 R. Sindhuja. All Rights Reserved.</p>
+      <p>© 2026 SINDHUJA R. All Rights Reserved.</p>
     </footer>
   );
 }

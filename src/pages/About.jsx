@@ -11,13 +11,15 @@ function About() {
         <h2>Who Am I?</h2>
 
         <p>
-          I am R. Sindhuja, a third-year B.Tech
+          I am SINDHUJA R, a third-year B.Tech
           Information Technology student at
           PGP College of Engineering and Technology.
+          I focus on Full Stack Web Development and enjoy
+          building responsive, practical web applications.
         </p>
 
         <p>
-          Location: Mettupalayam, Tamil Nadu
+          Location: Mettuppalayam, Tamil Nadu
         </p>
 
         <p>
@@ -25,7 +27,7 @@ function About() {
         </p>
 
         <p>
-          I have an interest in Full Stack Development,
+          I have an interest in Full Stack Web Development,
           Python Programming, Web Technologies and
           Software Development.
         </p>
@@ -39,9 +41,10 @@ function About() {
         <h2>Education</h2>
 
         <div className="education-card">
-          <h3>B.Tech – Information Technology</h3>
+          <h3>Bachelor of Technology (B.Tech) – Information Technology</h3>
           <p>PGP College of Engineering and Technology</p>
           <p>Third Year | Fifth Semester</p>
+          <p>Location: Mettuppalayam, Tamil Nadu</p>
         </div>
       </div>
     </section>

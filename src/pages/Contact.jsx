@@ -8,11 +8,11 @@ function Contact() {
       <h1 className="section-title">Contact Me</h1>
 
       <div className="contact-card">
-        <h2>R. Sindhuja</h2>
+        <h2>SINDHUJA R</h2>
 
         <p>Department: Information Technology</p>
         <p>College: PGP College of Engineering and Technology</p>
-        <p>Location: Mettupalayam, Tamil Nadu</p>
+        <p>Location: Mettuppalayam, Tamil Nadu</p>
         <p>Languages: Tamil and English</p>
         <p>
           Email:{" "}

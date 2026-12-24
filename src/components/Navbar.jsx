@@ -4,7 +4,7 @@ import React from "react";
 function Navbar() {
   return (
     <nav className="navbar">
-      <a href="#home" className="logo">Sindhuja.</a>
+      <a href="#home" className="logo">SINDHUJA R</a>
 
       <div className="nav-links">
         <a href="#home">Home</a>
