@@ -96,6 +96,7 @@ body {
   width: 280px;
   height: 280px;
   object-fit: cover;
+  object-position: 50% 58%;
   border-radius: 50%;
   border: 5px solid #38bdf8;
   box-shadow: 0 0 35px #0ea5e955;
