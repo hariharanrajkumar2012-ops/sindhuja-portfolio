@@ -13,6 +13,12 @@ function Contact() {
         <p>Department: Information Technology</p>
         <p>College: PGP College of Engineering and Technology</p>
         <p>Location: Namakkal, Tamil Nadu</p>
+        <p>
+          Email:{" "}
+          <a href="mailto:hariharanrajkumar2012@gmail.com">
+            hariharanrajkumar2012@gmail.com
+          </a>
+        </p>
 
         <p>
           I am interested in internships,
@@ -21,7 +27,7 @@ function Contact() {
 
         <div className="contact-links">
           <a
-            href="mailto:sindhuja6393@gmail.com"
+            href="mailto:hariharanrajkumar2012@gmail.com"
             className="primary-btn"
           >
             Email Me
@@ -37,7 +43,7 @@ function Contact() {
           </a>
 
           <a
-            href="https://www.linkedin.com/in/sindhu-sindhuja-0969533aa"
+            href="https://www.linkedin.com/in/sindhu-sindhuja-0969533aa?utm_source=share_via&utm_content=profile&utm_medium=member_android"
             className="outline-btn"
             target="_blank"
             rel="noopener noreferrer"
