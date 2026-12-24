@@ -44,7 +44,7 @@ function About() {
           <h3>Bachelor of Technology (B.Tech) – Information Technology</h3>
           <p>PGP College of Engineering and Technology</p>
           <p>Third Year | Fifth Semester</p>
-          <p>Location: Mettupalayam, Trichy, Tamil Nadu</p>
+          <p>Location: Namakkal, Trichy, Tamil Nadu</p>
         </div>
       </div>
     </section>
