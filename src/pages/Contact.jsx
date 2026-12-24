@@ -19,12 +19,32 @@ function Contact() {
           Full Stack Development and IT opportunities.
         </p>
 
-        <a
-          href="mailto:sindhuja6393@gmail.com"
-          className="primary-btn"
-        >
-          Email Me
-        </a>
+        <div className="contact-links">
+          <a
+            href="mailto:sindhuja6393@gmail.com"
+            className="primary-btn"
+          >
+            Email Me
+          </a>
+
+          <a
+            href="https://github.com/hariharanrajkumar2012-ops"
+            className="outline-btn"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub
+          </a>
+
+          <a
+            href="https://www.linkedin.com/in/sindhu-sindhuja-0969533aa"
+            className="outline-btn"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            LinkedIn
+          </a>
+        </div>
       </div>
     </section>
   );
